@@ -1,0 +1,24 @@
+<div th:fragment="quiz" xmlns:th="http://www.thymeleaf.org">
+    <h2>Quiz</h2>
+    <p style="margin-top:1rem;color:#666;">Your quiz results will appear here.</p>
+    <div th:if="${quizResults}">
+        <table style="width:100%;border-collapse:collapse;margin-top:1rem;">
+            <thead>
+                <tr style="text-align:left;border-bottom:2px solid #ddd;">
+                    <th style="padding:0.5rem;">Quiz Type</th>
+                    <th style="padding:0.5rem;">Question #</th>
+                    <th style="padding:0.5rem;">Correct</th>
+                    <th style="padding:0.5rem;">Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="result : ${quizResults}" style="border-bottom:1px solid #eee;">
+                    <td th:text="${result.quizType}" style="padding:0.5rem;"></td>
+                    <td th:text="${result.questionId}" style="padding:0.5rem;"></td>
+                    <td th:text="${result.correct}" style="padding:0.5rem;"></td>
+                    <td th:text="${#temporals.format(result.createdAt, 'yyyy-MM-dd HH:mm')}" style="padding:0.5rem;"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

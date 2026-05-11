@@ -1,0 +1,11 @@
+<nav class="top-nav" th:fragment="top-nav" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+    <div>
+        <strong>License Program</strong>
+    </div>
+    <div>
+        <span sec:authorize="isAuthenticated()">Hello, <span sec:authentication="name"></span></span>
+        <form sec:authorize="isAuthenticated()" style="display:inline" th:action="@{/logout}" method="post">
+            <button type="submit" style="background:none;border:none;color:white;cursor:pointer;text-decoration:underline;">Logout</button>
+        </form>
+    </div>
+</nav>

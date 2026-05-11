@@ -1,0 +1,12 @@
+server:
+  port: 8081
+spring:
+  datasource:
+    username: respiro-user
+    password: respiro-user
+    url: jdbc:postgresql://192.168.40.4:5432/license-program
+  messages:
+    cache-duration: 0s
+  devtools:
+    livereload:
+      enabled: true
