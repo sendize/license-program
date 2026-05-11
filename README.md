@@ -2,7 +2,7 @@
 
 * Index is handled by QuizCtrl, should be main? QuizCtrl in web-app not the quiz module. Business-logic on controller files. (generalization: a lot of things do not belong to where they are placed)
 
-* .svgs/pictures in base static folder (should be in a separate folder? It dirties project view with a long ass list for the static folder)
+* .svgs/pictures in base static folder (should be in a separate folder? It dirties project view with a long list for the static folder)
 
 * "Partner" unused, for future or codex automation?
 
@@ -11,7 +11,7 @@
 # Quiz
 
 * ALL quizzes loaded in memory on start-up, maybe prefer lazy-loading?
-* ID is loaded separately? should be 
+* Hashed ID is loaded separately ? should be loaded in the same code as loading the questions?
 
 
 
