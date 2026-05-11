@@ -1,6 +1,6 @@
 # General
 
-* Index is handled by QuizCtrl, should be main? QuizCtrl in web-app not the quiz module. Business-logic on controller files. (generalization: a lot of things do not belong to where they are placed)
+* Index is handled by QuizCtrl, should be main? QuizCtrl in web-app not the quiz module. Business-logic on controller files. (generalization: a lot of things do not belong to the module they are placed)
 
 * .svgs/pictures in base static folder (should be in a separate folder? It dirties project view with a long list for the static folder)
 
