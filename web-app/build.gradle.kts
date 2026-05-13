@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.spring.boot)
     alias(libs.plugins.kotlin.jvm)
     alias(libs.plugins.kotlin.plugin.spring)
+    alias(libs.plugins.jte)
 }
 
 
@@ -24,11 +25,8 @@ dependencies {
     developmentOnly(platform(org.springframework.boot.gradle.plugin.SpringBootPlugin.BOM_COORDINATES))
 
     implementation(libs.spring.boot.starter.webmvc)
-    implementation(libs.spring.boot.starter.thymeleaf)
+    implementation(libs.jte.spring.boot.starter)
     implementation(libs.spring.boot.starter.security)
-    implementation(libs.spring.boot.starter.actuator)
-    implementation(libs.spring.boot.starter.jdbc)
-    implementation(libs.thymeleaf.extras.springsecurity6)
     implementation(libs.spring.boot.starter.session.jdbc)
     implementation(libs.spring.boot.starter.security.oauth2.client)
     implementation(libs.spring.security.oauth2.jose)
@@ -45,4 +43,14 @@ dependencies {
 
     runtimeOnly(libs.postgresql)
     testImplementation(libs.spring.boot.starter.test)
+}
+
+jte {
+    generate()
+}
+
+tasks.processResources {
+    from("src/main/jte") {
+        into("jte")
+    }
 }

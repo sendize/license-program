@@ -8,8 +8,7 @@
 
 
 
-# Quiz
-
+# Quiz  
 * ALL quizzes loaded in memory on start-up, maybe prefer lazy-loading?
 * Hashed ID is loaded separately ? should be loaded in the same code as loading the questions?
 

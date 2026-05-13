@@ -24,7 +24,7 @@ class HomeCtrl(
     fun app(): String {
         val isAuthenticated = authSc.isAuthenticated()
         return if(isAuthenticated) {
-            "layout.html"
+            "layout"
         }else{
             "redirect:/"
         }

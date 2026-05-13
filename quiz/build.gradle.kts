@@ -10,7 +10,6 @@ dependencies {
     implementation(libs.spring.boot.starter)
     implementation(libs.spring.boot.starter.jdbc)
     implementation(libs.spring.boot.starter.webmvc)
-    implementation(libs.spring.boot.starter.thymeleaf)
     implementation(libs.spring.web)
     implementation(libs.kotlin.reflect)
     implementation(libs.jackson.module.kotlin)

@@ -1,5 +1,10 @@
 server:
   port: 8081
+gg:
+  jte:
+#    usePrecompiledTemplates: true
+    developmentMode: true
+    templateLocation: web-app/src/main/jte
 spring:
   datasource:
     username: respiro-user
